@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.keras
+results/*/pareto/
+results/*/rtl/
+results/npvlut_asic/
+report/*.pdf

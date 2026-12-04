@@ -1,0 +1,39 @@
+{
+ "raw_runs": 184,
+ "raw_events": 42516856,
+ "dropped_mu_le_0": 2329136,
+ "excluded_runs": [
+  [
+   299315,
+   26373,
+   0.428
+  ],
+  [
+   299390,
+   23154,
+   0.553
+  ],
+  [
+   300287,
+   58507,
+   0.558
+  ],
+  [
+   310574,
+   43415,
+   59.488
+  ]
+ ],
+ "std_runs": 180,
+ "std_events": 42365407,
+ "mu_mean": 24.567,
+ "mu_std": 6.969,
+ "npv_median": 15,
+ "npv_mean": 15.996,
+ "npv_p99": 31,
+ "npv_gt32": 254180,
+ "npv_gt32_pct": 0.6,
+ "npv_eq48": 139,
+ "distinct_groups": 938802,
+ "median_ev_per_group": 32
+}

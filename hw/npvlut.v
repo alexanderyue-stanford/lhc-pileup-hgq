@@ -1,0 +1,74 @@
+module npvlut(input clk, input [47:0] valid, output reg [7:0] mu_q);
+  integer i; reg [5:0] npv; reg [7:0] mu;
+  always @* begin npv = 0; for (i = 0; i < 48; i = i + 1) npv = npv + valid[i]; end
+  always @* begin
+    case (npv)
+      6'd0: mu = 8'd75;
+      6'd1: mu = 8'd84;
+      6'd2: mu = 8'd56;
+      6'd3: mu = 8'd58;
+      6'd4: mu = 8'd59;
+      6'd5: mu = 8'd61;
+      6'd6: mu = 8'd63;
+      6'd7: mu = 8'd66;
+      6'd8: mu = 8'd68;
+      6'd9: mu = 8'd71;
+      6'd10: mu = 8'd75;
+      6'd11: mu = 8'd78;
+      6'd12: mu = 8'd82;
+      6'd13: mu = 8'd86;
+      6'd14: mu = 8'd91;
+      6'd15: mu = 8'd96;
+      6'd16: mu = 8'd100;
+      6'd17: mu = 8'd105;
+      6'd18: mu = 8'd109;
+      6'd19: mu = 8'd113;
+      6'd20: mu = 8'd117;
+      6'd21: mu = 8'd120;
+      6'd22: mu = 8'd123;
+      6'd23: mu = 8'd126;
+      6'd24: mu = 8'd128;
+      6'd25: mu = 8'd131;
+      6'd26: mu = 8'd133;
+      6'd27: mu = 8'd135;
+      6'd28: mu = 8'd137;
+      6'd29: mu = 8'd139;
+      6'd30: mu = 8'd141;
+      6'd31: mu = 8'd144;
+      6'd32: mu = 8'd146;
+      6'd33: mu = 8'd148;
+      6'd34: mu = 8'd151;
+      6'd35: mu = 8'd153;
+      6'd36: mu = 8'd156;
+      6'd37: mu = 8'd158;
+      6'd38: mu = 8'd161;
+      6'd39: mu = 8'd163;
+      6'd40: mu = 8'd165;
+      6'd41: mu = 8'd166;
+      6'd42: mu = 8'd168;
+      6'd43: mu = 8'd170;
+      6'd44: mu = 8'd171;
+      6'd45: mu = 8'd172;
+      6'd46: mu = 8'd177;
+      6'd47: mu = 8'd175;
+      6'd48: mu = 8'd176;
+      6'd49: mu = 8'd176;
+      6'd50: mu = 8'd176;
+      6'd51: mu = 8'd176;
+      6'd52: mu = 8'd176;
+      6'd53: mu = 8'd176;
+      6'd54: mu = 8'd176;
+      6'd55: mu = 8'd176;
+      6'd56: mu = 8'd176;
+      6'd57: mu = 8'd176;
+      6'd58: mu = 8'd176;
+      6'd59: mu = 8'd176;
+      6'd60: mu = 8'd176;
+      6'd61: mu = 8'd176;
+      6'd62: mu = 8'd176;
+      6'd63: mu = 8'd176;
+      default: mu = 8'd0;
+    endcase
+  end
+  always @(posedge clk) mu_q <= mu;
+endmodule

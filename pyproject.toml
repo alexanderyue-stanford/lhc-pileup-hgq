@@ -1,0 +1,14 @@
+[project]
+name = "lhc-pileup-hgq"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "awkward>=2.14.0",
+    "numpy>=2.0",
+    "uproot>=5.7.7",
+    "matplotlib",
+    "hgq2; sys_platform == 'linux'",
+    "da4ml>=0.6; sys_platform == 'linux'",
+    "jax[cuda12]; sys_platform == 'linux'",
+    "yowasp-yosys; sys_platform == 'linux'",
+]
